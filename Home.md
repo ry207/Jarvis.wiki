@@ -6,13 +6,13 @@ Welcome to the official wiki for **Jarvis**, an AI chatbot inspired by J.A.R.V.I
 
 ## Table of Contents
 
-- [[About](https://github.com/ry207/Jarvis/wiki/Home/_edit#about)](#about)
-- [[Installation](https://github.com/ry207/Jarvis/wiki/Home/_edit#installation)](#installation)
-- [[Features](https://github.com/ry207/Jarvis/wiki/Home/_edit#features)](#features)
-- [[Usage](https://github.com/ry207/Jarvis/wiki/Home/_edit#usage)](#usage)
-- [[Requirements](https://github.com/ry207/Jarvis/wiki/Home/_edit#requirements)](#requirements)
-- [[Contributions](https://github.com/ry207/Jarvis/wiki/Home/_edit#contributions)](#contributions)
-- [[Known Issues](https://github.com/ry207/Jarvis/wiki/Home/_edit#known-issues)](#known-issues)
+- [About](https://github.com/ry207/Jarvis/wiki/Home/_edit#about)
+- [Installation](https://github.com/ry207/Jarvis/wiki/Home/_edit#installation)
+- [Features](https://github.com/ry207/Jarvis/wiki/Home/_edit#features)
+- [Usage](https://github.com/ry207/Jarvis/wiki/Home/_edit#usage)
+- [Requirements](https://github.com/ry207/Jarvis/wiki/Home/_edit#requirements)
+- [Contributions](https://github.com/ry207/Jarvis/wiki/Home/_edit#contributions)
+- [Known Issues](https://github.com/ry207/Jarvis/wiki/Home/_edit#known-issues)
 
 ---
 
