@@ -103,12 +103,12 @@ Jarvis >> search
 
 ```
 Jarvis >> terminal 
->> Whats the device name:  <host name>
+>> Whats the device name:  bernard
 >> 102.129.154.255
 >> Copy the ip above then paste here: <the ip provided>102.129.154.255
 >> Now enter your password and continue.
 >> <host name>@<ip>'s password: <device password>
-Bernard $ 
+>> bernard@102.129.154.255 $ 
 
 ```
 
@@ -129,6 +129,8 @@ Jarvis >>
 
 ```
 
+```
+
 Jarvis >> get video
 >> URL: <youtube video url>
 
@@ -139,8 +141,38 @@ Now we can view the file with the movie command
 ```
 
 Jarvis >> movie
->> runs ls command so you can copy paste the file you just downloaded
 >> Name of video file: 'Me at the zoo.webm'
+
+```
+
+```
+
+Jarvis >> hack
+>> Select level 0-34: 0
+>> Password is bandit0, good luck.
+                         _                     _ _ _   
+                        | |__   __ _ _ __   __| (_) |_ 
+                        | '_ \ / _` | '_ \ / _` | | __|
+                        | |_) | (_| | | | | (_| | | |_ 
+                        |_.__/ \__,_|_| |_|\__,_|_|\__|
+                                                       
+
+                      This is an OverTheWire game server. 
+            More information on http://www.overthewire.org/wargames
+
+>> bandit0@bandit.labs.overthewire.org's password: 
+
+>> bandit0@bandit:~$ 
+
+
+```
+
+```
+
+Jarvis >> download
+>> Wikipage to get: Mark Zuckerberg
+>> Serving HTTP on 127.0.0.1 port 8000 (http://127.0.0.1:8000/) ...
+
 
 ```
 ---
