@@ -181,8 +181,8 @@ Jarvis >> download
 ```
 
 Jarvis >> definition
-Word to search: negligent
-searching at: https://www.merriam-webster.com/dictionary/negligent?src=search-dict-hed
+>> Word to search: negligent
+>> searching at: https://www.merriam-webster.com/dictionary/negligent?src=search-dict-hed
 -------------------------------------------------------------------
 Word:           negligent
 
